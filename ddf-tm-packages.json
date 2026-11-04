@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "type": "tavern-repository",
+  "name": "DragonsDrinkFree: TavernPackages",
+  "packages": [
+    {
+      "id": "tm-forums",
+      "kind": "module ",
+      "name": "Forums",
+      "version": "1.0.0",
+      "description": "Web-style forums for Moot Halls and campaigns. Sections group categories; each category opens in its own workspace tab and holds threads and replies, kept as on-demand collection records. Roles made by admins grant per-category access, moderation or admin rights. A dot marks categories with new posts.",
+      "tags": ["module"],
+      "manifest": "https://github.com/DragonsDrinkFree/tm-forums-module/releases/latest/download/tavern.json"
+    }
+  ],
+  "includes": []
+}

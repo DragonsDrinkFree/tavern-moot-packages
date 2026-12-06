@@ -3,6 +3,15 @@
   "type": "tavern-repository",
   "name": "DragonsDrinkFree: TavernPackages",
   "packages": [
+        {
+      "id": "osr",
+      "kind": "system",
+      "name": "OSR",
+      "version": "0.2.0",
+      "description": "An OSR system for Tavern Moot: B/X and AD&D-flavoured play, Dolmenwood support, and home-brewable magic.",
+      "tags": ["OSR"],
+      "manifest": "https://github.com/DragonsDrinkFree/tm-osr-system/releases/latest/download/tavern.json"
+    },
     {
       "id": "tm-forums",
       "kind": "module",
